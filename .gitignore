@@ -3,3 +3,5 @@ eslint.config.js
 package-lock.json
 package.json
 .getignore
+notes-api-webserver.pem
+notes-api-webserver-key.pem
